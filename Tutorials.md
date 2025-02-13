@@ -1,6 +1,6 @@
 <details>
 
-<summary>DIGITIZE Tutorial</summary>
+<summary>DIGITIZE</summary>
 
 # DIGITIZE Tutorial
 
