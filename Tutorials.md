@@ -2,7 +2,7 @@
 
 <summary>DIGITIZE</summary>
 
-# DIGITIZE Tutorial
+# DIGITIZE
 
 * Data for DIGITIZE tutorial can be downloaded from this repo (tutorial_data.zip)
 
